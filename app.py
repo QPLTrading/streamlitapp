@@ -67,7 +67,7 @@ slides = [
     {
         "slide_no": 4,
         "title": "Investment Data Expertise",
-        "text": "I work extensively with equities and futures tick data, vendor feeds like Bloomberg andRefinitiv, and index data such as MSCI."
+        "text": "I work extensively with equities and futures tick data, vendor feeds like Bloomberg and Refinitiv, and index data such as MSCI."
     },
     {
         "slide_no": 5,
